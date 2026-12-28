@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "devenv",
+	"version": "${version}",
+	"name": "Dev Environment",
+	"description": "Client-side mod that replaces the elytra with a Frieren-style staff: ridden while gliding and held in hand while grounded.",
+	"authors": [
+		"Flexing1612"
+	],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.devenv.DevEnvMod"
+		],
+		"client": [
+			"com.example.devenv.client.DevEnvClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "devenv.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

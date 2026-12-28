@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "com.example.devenv.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"AvatarRendererMixin",
+		"PlayerModelMixin",
+		"WingsLayerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
