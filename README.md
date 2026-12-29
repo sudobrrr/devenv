@@ -16,8 +16,8 @@ A client-side Fabric mod for Minecraft: Java Edition that replaces the elytra wi
 
 ## Download
 
-- [GitHub Releases](https://github.com/sudobrrr/devenv/releases) — grab `devenv-1.0.0.jar` from the latest release.
-- Every push to `main` is also built by GitHub Actions; the jar is available as a workflow artifact under the [Actions](https://github.com/sudobrrr/devenv/actions) tab (sign-in required for artifacts).
+- [GitHub Releases](https://github.com/sudobrrr/freiren-elytra-mod/releases) — grab `devenv-1.0.0.jar` from the latest release.
+- Every push to `main` is also built by GitHub Actions; the jar is available as a workflow artifact under the [Actions](https://github.com/sudobrrr/freiren-elytra-mod/actions) tab (sign-in required for artifacts).
 
 ## Installation
 
